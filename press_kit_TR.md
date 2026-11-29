@@ -1,120 +1,97 @@
-# PSYCHOBYL — Press Kit (Türkçe)
+# PSYCHOBYL Basın Kiti (Türkçe)
 
-> 2084 yılında Chernobyl Bölgesi'nde geçen bir auto-battler / idle / extraction / RPG karışımı.
+> 2084 Çernobil Bölgesi'nde geçen bir idle extraction RPG. Erken Erişim 3 Aralık 2026'da.
+
+Web basın kiti: https://psychenoumenon.github.io/psychobyl-presskit/
 
 ---
 
-## 📌 Künye
+## Künye
 
 | | |
 |---|---|
-| **Geliştirici** | Boisha Games (Boris & Baisha) |
+| **Geliştirici** | Boisha Games (Boris ve Baisha) |
 | **Yayıncı** | Boisha Games |
-| **Platform** | Steam (Windows) — macOS/Linux post-launch |
-| **Türler** | Auto-battler, Idle, Extraction, RPG, Survival, Atmosferik |
-| **Çıkış** | Early Access — Ağustos 2026 |
-| **Fiyat** | EA $5 / Tam Çıkış $8 |
-| **Diller** | İngilizce, Türkçe (launch'ta) |
-| **Oyuncu Sayısı** | Yalnızca tek oyunculu |
-| **Engine** | Özel — Electron + React + TypeScript |
-| **Steam Sayfası** | https://store.steampowered.com/app/4514090/PSYCHOBYL/ |
-| **Basın İletişim** | boisha.gamedev@gmail.com |
+| **Platform** | PC (Windows), Steam |
+| **Çıkış** | Erken Erişim, 3 Aralık 2026 |
+| **Demo** | Ücretsiz, Steam Next Fest, Ekim 2026 |
+| **Fiyat** | 6 $ (ABD), Steam'de bölgesel fiyatlandırma |
+| **Tür** | Idle, Extraction, RPG, Auto-battler |
+| **Oyuncu** | Tek oyunculu, isteğe bağlı asenkron PvP (çevrimiçi) |
+| **Diller** | İngilizce, Türkçe |
+| **Motor** | Özel (Electron, React, TypeScript) |
+| **Steam sayfası** | https://store.steampowered.com/app/4514090/PSYCHOBYL/ |
+| **Basın iletişimi** | boisha.gamedev@gmail.com |
 
 ---
 
-## ⚡ Kısa Açıklama (Tek Cümle Hook)
+## Kısa Tanıtım
 
-PSYCHOBYL, 2084 yılında Chernobyl Bölgesi'nde geçen bir auto-battler / idle / extraction / RPG karışımıdır. Her ölüm seni Genesis ile yeniden doğurur. İlerledikçe bitmek bilmeyen farkındalık katmanlarını aşarak Bölge'de hayatta kalmaya çalışırsın.
-
----
-
-## 🎮 Temel Özellikler
-
-- **Sıra tabanlı dalga savaşı** — refleks değil, karar verme yeteneğine dayalı auto-battler tarzı combat
-- **Gerçek bir extraction gerilimi** — Bölge'den çıkartmadığın loot kalıcı olarak kaybolur
-- **Otantik idle katmanı** — sen çevrimdışıyken bile Stalker'ın Bölge'yi taramaya, loot toplamaya devam eder
-- **Bölge'den topladığın farklı materyaller ile sığınağını geliştir**, odaklanmak istediğin build'i kur ve her seferinde daha da güçlen
-- **Genesis prestige döngüsü** — öl, geri dön, daha güçlü hale gel, Bölge'nin daha derinine in. Tek oyunculu. Mikro işlem yok. FOMO yok. Live-service yok.
+PSYCHOBYL, 2084 Çernobil Bölgesi'nde geçen bir idle extraction RPG. Dövüşler kendiliğinden ilerliyor; kazandıran şey build'in, ekipmanın ve ne zaman çıktığın. Her baskın, bir dalga daha ile sağ çıkmak arasında bir kumar.
 
 ---
 
-## 🌫️ Atmosfer ve Hikaye
+## Oyun Hakkında
 
-**Yıl 2084.** Chernobyl Bölgesi ikinci kez patladı — ama bu sefer yayılan sadece radyasyon değildi. **Bilinç de yayıldı.** Bölge'ye giren her zihin önce parçalanıyor, sonra yeniden şekilleniyor. Buna "**Genesis**" diyorlar.
+2084'te Çernobil Bölgesi ikinci kez patladı. Bu sefer yayılan sadece radyasyon değildi, bilinç de yayıldı. Bölgeye giren her zihin önce parçalanıyor, sonra yeniden şekilleniyor. Buna Genesis diyorlar.
 
-Sen bir **Stalker'sın**. Bölge seni çağırıyor — çünkü ruhun, onun son eksik parçası.
+Sen bir Drevniksin: ganimet için bölgeye baskın yapan, mutant, haydut ve anomali dalgalarıyla savaşan bir stalker. Dövüşler kendiliğinden ilerliyor, sen ise etrafındaki her şeyi şekillendiriyorsun: build'ini, ekipmanını, yeteneklerini ve kullandığın sarf malzemelerini.
 
-Anomalilere ve artifaktlara yön veren acımasız bir ekonomide hayatta kalmaya çalışırsın. Mutantlar, haydutlar ve Dikitaş fraksiyonları arasında loot için ölümüne baskınlar yaparsın. Bölge'den topladığın farklı materyallerle sığınağını geliştirir, odaklanmak istediğin build'i kurar, her seferinde daha da güçlenirsin.
+Her baskındaki asıl karar ne zaman çıkacağın. Bir dalga daha ilerleyip daha iyi ganimet mi toplayacaksın, yoksa ölüp taşıdıklarının yarısını ya da tamamını kaybetmeden çıkışa mı gideceksin? Baskınlar arasında nöbet noktanda dinleniyor, sığınağını geliştiriyor, eşya üretiyor, araştırma yapıyor ve bölgenin daha zorlu kısımlarına hazırlanıyorsun.
 
-Sığınağında soluklan, dinlen, canını yenile. Tüccarlardan görev al, silah sat, saygınlık kazan. Envanterini düzenle, 15+ farklı harita arasında seçim yap, yeteneklerini diz ve yeni eşyalar üreterek bir sonraki baskınına karakterini hazırla. Dikkatli oynamazsan kazandıklarını kaybedersin — **Bölge gözünün yaşına bakmaz.**
+Erken Erişim sürümü 3 Aralık 2026'da çıkıyor. Drevniklerin birbirine baskın yaptığı isteğe bağlı asenkron PvP modu Nabeg'i getiriyor. Yanında klanlar, haritaların altına gizlenmiş zindanlar ve seviye sınırını 50'den 75'e taşıyan Aşırı Yük de geliyor. Erken Erişim beş Genesis döngüsünü kapsıyor.
 
-Her ölüm son değildir. Ölüm, geri besleme döngüsünün bir parçasıdır. **Bu Bölge seni kırarak inşa eder.**
-
----
-
-## 👥 Ekip
-
-**PSYCHOBYL, Boisha Games'in ilk oyunu.** İki kişilik bir ekibiz:
-
-- **Boris** — solo geliştirici, tüm teknik tarafı yürütüyor (kod, sistem tasarımı, build, deploy)
-- **Baisha** — co-creator ve tasarım partneri, fikir geliştirme, dengeleme, oyun testi ve tasarım kararları
-
-PSYCHOBYL'in fikri, **S.T.A.L.K.E.R. serisinin atmosferinden ilham** alarak doğdu — ama tamamen farklı bir tür kombinasyonunda. Solo bir geliştiriciyle Bölge'nin klostrofobik FPS hissini birebir aktarmak imkânsızdı; bunun yerine **kararlar ve ekonomi odaklı, sırayla oynanan bir extraction RPG'ye** yeniden uyarladık. Idle katmanı ise iş çıkışı yorgun oyunculara selam: oyunu açıyorsun, Stalker'ının çevrimdışı olduğun süre boyunca topladığı şeyleri görüyorsun, ardından bir sonraki baskına çıkıyorsun.
-
-4 aylık geliştirme sürecinde **AI'ı tüm pipeline boyunca bir araç olarak kullandık** — kod yardımı için Cursor + Claude, marketing görselleri ve bazı in-game asset'ler için generative AI. **Oyun tasarımı, mekanikleri, dengelemesi, lore'u, UI/UX'i ve genel yön tamamen bize ait** (tam beyan Steam sayfasında).
+Ücretsiz demo 1.600'den fazla indirildi ve oyuncuların yarısından fazlası bir saatten uzun oynadı.
 
 ---
 
-## 💡 İlham Kaynakları
+## Öne Çıkanlar
 
-- **S.T.A.L.K.E.R. serisi** — Bölge kimliği ve atmosferin temel kaynağı
-- **Metro Exodus** — post-Sovyet endüstriyel çöküş hissi
-- **Melvor Idle** — sadece idle katmanının yapısı için referans
+- **Refleks değil, karar.** Dövüşler kendiliğinden ilerliyor. Build, ekipman, sarf malzemesi ve doğru zamanlamayla kazanıyorsun.
+- **Gerçek extraction gerilimi.** Baskında ölürsen ganimetinin yarısını ya da tamamını, üstüne ruble ve XP kaybedersin.
+- **Gerçek bir idle katmanı.** Oto baskın, oto satış, oto üretim ve oto kuşanma Drevnik'ini çalıştırmaya devam eder, sığınağın sen yokken bile üretir.
+- **Derin build sistemi.** 205 perk, silah ve zırh imzaları, set bonusları, 40 yoldaş ve 320 araştırma kaydı.
+- **Sığınak, üretim, tüccarlar.** Nöbet noktası, radar sinyalleri, sığınak tesisleri ve 442 üretim tarifi.
+- **Genesis ve Aşırı Yük.** 50. seviyede bölge seni yeniden inşa ediyor. Aşırı Yük seni 75'e kadar taşıyor, her seviye +%1 ganimet ve hasar veriyor.
+- **Yeni: Nabeg, asenkron PvP.** Kayıt başına seçilen isteğe bağlı bir mod. Diğer Drevniklere baskın yap, sen çevrimdışıyken savunma teçhizatın senin yerine savaşsın. Kazanınca her yuvadan bir eşya al, Gümüş'ten Platin'e tırman ve künyelerini Krazov'la takas et.
+- **Yeni: Zindanlar.** Haritaların altında kendi canavarları ve bossları olan zindanlar var. Anahtarlar üstteki haritada düşüyor, ekipmanın çoğu ise aşağıda bekliyor.
+- **Yeni: Klanlar.** Nabeg'de klan kur ya da bir klana katıl, ortak karargâhı geliştir ve haftalık operasyonlara birlikte gir.
 
----
-
-## 🛠️ Teknik Detaylar
-
-- **Stack:** Electron + React + TypeScript (özel web tabanlı engine)
-- **Platform:** Steam — Windows (öncelik), macOS / Linux (post-launch hedefi)
-- **EA Launch:** Ağustos 2026
-- **Fiyat:** EA $5, tam çıkış $8
-- **Dil desteği:** İngilizce, Türkçe (launch'ta), diğerleri post-launch
-- **Sadece tek oyunculu** — multiplayer planlanmıyor
-- **AI kullanımı:** Steam sayfasında tam beyan — pre-generated marketing visuals, bazı in-game art, kod yardımı; tasarım/mekanik/denge/lore tamamen ekibe ait
+Özünde tek oyunculu. İsteğe bağlı asenkron PvP. Mikro ödeme yok.
 
 ---
 
-## 🖼️ Asset'ler
+## Ekip
 
-### Oyun logoları ve kapsülleri
-- `assets/branding/library_logo_1280x720.png` — ana oyun logosu (transparan)
-- `assets/branding/header_capsule_920x430.png` — Steam header capsule
-- `assets/branding/main_capsule_1232x706.png` — ana marketing capsule (Stalker key art)
-- `assets/branding/vertical_capsule_748x896.png` — vertical capsule (Stalker Bölge'ye yürüyor)
-- `assets/branding/library_hero_3840x1240.jpg` — geniş sinematik key art
+PSYCHOBYL, Boisha Games'in ilk oyunu ve iki kişilik bir ekip tarafından yapılıyor:
 
-### Oyun içi ekran görüntüleri (1920×1080, .png)
-- `assets/screenshots/BASKIN.png` — Baskın seçim ekranı ("Industrial Ruins" haritası)
-- `assets/screenshots/BASKIN AKTİF.png` — Aktif baskın combat (sıra tabanlı dalga sistemi)
-- `assets/screenshots/STALKER.png` — Stalker karakteri & envanter
-- `assets/screenshots/SIĞINAK.png` — Sığınak yükseltme sistemi (combat tesisleri)
-- `assets/screenshots/CRAFT.png` — Crafting arayüzü (weapon parts)
-- `assets/screenshots/TÜCCAR.png` — Tüccar arayüzü (Zero — engineer tüccar)
-- `assets/screenshots/NÖBET.png` — Nöbet Postası (dinlenme, askeri radar)
-- `assets/screenshots/PERK.png` — Yetenek ağacı (Combat / Survival / Fortune / Anomaly / Idle)
+- **Boris:** geliştirme, sistemler ve build; dövüş motorundan Steam entegrasyonuna kadar teknik tarafı yürütüyor.
+- **Baisha:** ortak yaratıcı; fikir geliştirme, denge, oyun testi ve tasarım kararlarını şekillendiriyor.
 
-### Fragman
-- YouTube linki: *(yüklendiğinde eklenecek)*
+PSYCHOBYL, S.T.A.L.K.E.R. serisinin atmosferine duyduğumuz sevgiden doğdu, ama bambaşka bir türde yeniden yorumlandı. Bölgeyi birinci şahıs nişancı olarak yeniden yaratmak iki kişilik bir ekip için gerçekçi değildi, biz de onu kararlar ve ekonomi üzerine kurulu bir extraction RPG'ye dönüştürdük.
+
+**Yapay zeka beyanı.** PSYCHOBYL, geliştirme sürecinin tamamında görsel ve kod dahil yapay zeka araçları kullanılarak yapılıyor. Her sistemi biz yönlendirdik, test ettik ve dengeledik. Bu, Steam sayfamızda da belirtiliyor. Fragman oyun içinden kaydedildi.
+
+İlham kaynakları: S.T.A.L.K.E.R., Metro Exodus, Melvor Idle.
 
 ---
 
-## 📬 İletişim
+## Dosyalar
 
-- **E-posta:** boisha.gamedev@gmail.com
-- **Steam Sayfası:** https://store.steampowered.com/app/4514090/PSYCHOBYL/
-- **Press Key:** Talep üzerine ücretsiz Steam key sağlarız — anında indirip oynanabilir
+Bütün dosyalar web basın kitinde ve ZIP'te:
+https://psychenoumenon.github.io/psychobyl-presskit/assets/download/PSYCHOBYL_press_assets.zip
+
+- Oynanış fragmanı (MP4)
+- 10 ekran görüntüsü (1920×1080)
+- Logo, atom işareti, kütüphane logosu, kapsüller ve ana görsel
 
 ---
 
-*Press kit son güncelleme: Haziran 2026*
+## İletişim
+
+- **E-posta:** boisha.gamedev@gmail.com (basın için key talebi)
+- **Steam:** https://store.steampowered.com/app/4514090/PSYCHOBYL/
+- **Discord:** https://discord.gg/8xTkySdYR3
+- **Instagram:** https://www.instagram.com/boisha.games/
+
+*Son güncelleme: Kasım 2026*

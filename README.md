@@ -13,8 +13,10 @@ Official press kit for **PSYCHOBYL**, an auto-battler / idle / extraction / RPG 
 - `index.html` — Standalone press kit website (live at the link above)
 - `press_kit_EN.md` — English press kit text
 - `press_kit_TR.md` — Turkish press kit text
-- `assets/branding/` — Logos, capsules, hero art
-- `assets/screenshots/` — In-game screenshots (1920×1080)
+- `assets/img/brand/` — Logos, capsules, key art
+- `assets/img/shots/` — In-game screenshots (1920×1080)
+- `assets/video/` — Gameplay trailer and poster
+- `assets/download/` — All press assets in one ZIP
 
 Free press keys available on request — contact us at the email above.
 

@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PSYCHOBYL · Press Kit</title>
-<meta name="description" content="PSYCHOBYL press kit. An idle extraction RPG set in the Chernobyl Zone, 2084. By Boisha Games.">
+<meta name="description" content="PSYCHOBYL press kit. An idle extraction RPG set in the Chernobyl Zone, 2084, with optional asynchronous PvP. Early Access on December 3, 2026. By Boisha Games.">
 <meta property="og:title" content="PSYCHOBYL · Press Kit">
-<meta property="og:description" content="An idle extraction RPG set in the Chernobyl Zone, 2084.">
-<meta property="og:image" content="assets/img/brand/header_capsule_920x430.png">
+<meta property="og:description" content="An idle extraction RPG set in the Chernobyl Zone, 2084. Early Access on December 3, 2026.">
+<meta property="og:image" content="https://psychenoumenon.github.io/psychobyl-presskit/assets/img/brand/header_capsule_920x430.png">
 <link rel="icon" href="assets/img/brand/atom_logo.png">
 <style>
 @font-face{font-family:Rajdhani;src:url(assets/fonts/Rajdhani-Bold.ttf) format("truetype");font-weight:700;font-display:swap}
@@ -21,7 +21,6 @@ body.tr [lang=en],body:not(.tr) [lang=tr]{display:none!important}
 a{color:var(--g);text-decoration:none}
 h1,h2,h3,.raj{font-family:Rajdhani,"Segoe UI",sans-serif;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
 .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
-/* nav */
 nav{position:sticky;top:0;z-index:40;background:rgba(5,7,6,.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln2)}
 nav .wrap{display:flex;align-items:center;gap:26px;height:62px}
 nav .brand{display:flex;align-items:center;gap:10px}
@@ -33,7 +32,6 @@ nav ul a:hover{color:var(--g)}
 .lang{display:flex;border:1px solid var(--ln)}
 .lang button{background:none;border:0;color:var(--dim);font:700 13px Rajdhani;letter-spacing:.14em;padding:6px 11px;cursor:pointer}
 .lang button.on{background:var(--g);color:#071006}
-/* hero */
 .hero{position:relative;min-height:88vh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
 .hero .bg{position:absolute;inset:0;background:url(assets/img/hero_web.jpg) center/cover;filter:saturate(.8);transform:scale(1.04);animation:drift 30s ease-in-out infinite alternate}
 .hero .bg:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(5,7,6,.35),rgba(5,7,6,.92) 70%),linear-gradient(transparent 55%,var(--bg))}
@@ -43,6 +41,7 @@ nav ul a:hover{color:var(--g)}
 @keyframes pulse{50%{filter:drop-shadow(0 0 34px rgba(157,208,49,.7))}}
 .hero .wm{display:block;width:min(720px,86vw);margin:26px auto 0;filter:drop-shadow(0 0 18px rgba(157,208,49,.4))}
 .tag{margin-top:22px;font-family:Rajdhani;font-size:clamp(17px,2.2vw,23px);letter-spacing:.22em;color:var(--tx);text-transform:uppercase}
+.rel{display:inline-block;margin-top:18px;font:700 clamp(15px,1.8vw,19px) Rajdhani;letter-spacing:.24em;color:#071006;background:var(--g);padding:7px 16px;text-transform:uppercase;box-shadow:0 0 22px rgba(157,208,49,.35)}
 .chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
 .chips span{font:700 12px Rajdhani;letter-spacing:.2em;color:var(--g);border:1px solid var(--ln);padding:5px 12px;text-transform:uppercase}
 .ctas{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:36px}
@@ -50,7 +49,6 @@ nav ul a:hover{color:var(--g)}
 .btn:hover{background:rgba(157,208,49,.1);outline-color:var(--ln)}
 .btn.p{background:var(--g);color:#071006}
 .btn.p:hover{background:var(--g2)}
-/* sections */
 section{padding:92px 0 20px}
 .hd{display:flex;align-items:center;gap:18px;margin-bottom:34px}
 .hd h2{font-size:clamp(24px,3vw,32px);color:var(--g)}
@@ -60,31 +58,32 @@ section{padding:92px 0 20px}
 .panel:before,.panel:after{content:"";position:absolute;width:14px;height:14px;border:2px solid var(--g)}
 .panel:before{top:-2px;left:-2px;border-right:0;border-bottom:0}
 .panel:after{bottom:-2px;right:-2px;border-left:0;border-top:0}
-/* trailer */
 .vid{padding:10px}
 .vid video{display:block;width:100%;aspect-ratio:16/9;background:#000}
 .vid .miss{display:none;aspect-ratio:16/9;align-items:center;justify-content:center;flex-direction:column;gap:8px;background:#000 url(assets/video/poster.jpg) center/cover;color:var(--g);font:700 18px Rajdhani;letter-spacing:.2em;text-transform:uppercase;text-shadow:0 0 12px #000}
 .vid.nov video{display:none}.vid.nov .miss{display:flex}
-/* facts + about */
+.vcap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:16px;color:var(--dim);font-size:14px}
+.vcap a{font:700 13px Rajdhani;letter-spacing:.16em;text-transform:uppercase}
 .two{display:grid;grid-template-columns:380px 1fr;gap:40px;align-items:start}
 .facts{padding:26px 28px}
 .facts dl{display:grid;grid-template-columns:auto 1fr;gap:12px 18px}
 .facts dt{font:700 13px Rajdhani;letter-spacing:.16em;color:var(--dim);text-transform:uppercase;padding-top:2px}
 .facts dd{font-size:15px}
+.facts small{color:var(--dim)}
 .about p{margin-bottom:16px;font-size:17px;color:#cdd5c8}
 .about p.lead{font-size:20px;color:var(--tx);border-left:2px solid var(--g);padding-left:18px}
-.nums{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:40px}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;margin-top:40px}
 .nums div{text-align:center;padding:18px 6px;border:1px solid var(--ln2)}
 .nums strong{display:block;font:700 34px Rajdhani;color:var(--g);letter-spacing:.04em;text-shadow:0 0 14px rgba(157,208,49,.35)}
 .nums span{font:700 12px Rajdhani;letter-spacing:.16em;color:var(--dim);text-transform:uppercase}
-/* features */
 .feat{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .feat article{padding:26px 24px}
+.feat article.new{border-color:var(--g)}
 .feat em{font:700 13px Rajdhani;color:var(--g);letter-spacing:.2em;font-style:normal}
+.feat em i{font-style:normal;color:#071006;background:var(--g);padding:1px 7px;margin-left:8px;letter-spacing:.14em}
 .feat h3{font-size:19px;margin:8px 0 10px;letter-spacing:.1em}
 .feat p{font-size:15px;color:#bfc8ba}
 .pure{margin-top:26px;text-align:center;font:700 14px Rajdhani;letter-spacing:.24em;color:var(--dim);text-transform:uppercase}
-/* gallery */
 .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
 .gal a{display:block;border:1px solid var(--ln2);overflow:hidden;position:relative}
 .gal img{display:block;width:100%;transition:transform .4s,filter .4s;filter:saturate(.85)}
@@ -94,7 +93,6 @@ section{padding:92px 0 20px}
 .lb.on{display:flex}.lb img{max-width:94vw;max-height:84vh;border:1px solid var(--ln)}
 .lb .bar{display:flex;gap:12px}
 .lb button{background:none;border:1px solid var(--ln);color:var(--g);font:700 14px Rajdhani;letter-spacing:.16em;padding:8px 16px;cursor:pointer}
-/* assets */
 .assets{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
 .asset{padding:14px;display:flex;flex-direction:column;gap:10px}
 .asset .im{height:150px;display:flex;align-items:center;justify-content:center;background:#030403 repeating-conic-gradient(#0b0f0c 0 25%,#060806 0 50%) 0 0/18px 18px}
@@ -103,7 +101,6 @@ section{padding:92px 0 20px}
 .asset small{color:var(--dim)}
 .zip{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:24px 28px;margin-bottom:26px;flex-wrap:wrap}
 .zip h3{font-size:20px}.zip p{color:var(--dim);font-size:14px}
-/* ai + team + contact */
 .note{padding:26px 28px;border-left:3px solid var(--g)}
 .note p{color:#c8d0c3}
 .team{display:grid;grid-template-columns:1fr 1fr;gap:22px}
@@ -119,8 +116,8 @@ section{padding:92px 0 20px}
 footer{margin-top:90px;padding:34px 0;border-top:1px solid var(--ln2);text-align:center;color:var(--dim);font-size:13px}
 footer img{height:34px;opacity:.7;margin-bottom:10px}
 .rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
-@media(max-width:980px){nav ul{display:none}.two{grid-template-columns:1fr}.nums{grid-template-columns:repeat(3,1fr)}.feat{grid-template-columns:1fr}.team{grid-template-columns:1fr}.contact{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.nums{grid-template-columns:repeat(2,1fr)}.contact{grid-template-columns:1fr}.wrap{padding:0 18px}}
+@media(max-width:980px){nav ul{display:none}.two{grid-template-columns:1fr}.feat{grid-template-columns:1fr}.team{grid-template-columns:1fr}.contact{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.contact{grid-template-columns:1fr}.wrap{padding:0 18px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
@@ -145,7 +142,8 @@ footer img{height:34px;opacity:.7;margin-bottom:10px}
   <img class="atom" src="assets/img/brand/atom_logo.png" alt="">
   <img class="wm" src="assets/img/brand/wordmark_green.png" alt="PSYCHOBYL">
   <p class="tag"><span lang="en">An idle extraction RPG set in the Chernobyl Zone, 2084</span><span lang="tr">2084 Çernobil Bölgesi'nde geçen bir idle extraction RPG</span></p>
-  <div class="chips"><span>Idle</span><span>Extraction</span><span>RPG</span><span>Auto-battler</span><span>Survival</span></div>
+  <p class="rel"><span lang="en">Early Access · December 3, 2026</span><span lang="tr">Erken Erişim · 3 Aralık 2026</span></p>
+  <div class="chips"><span>Idle</span><span>Extraction</span><span>RPG</span><span>Auto-battler</span><span lang="en">Async PvP</span><span lang="tr">Asenkron PvP</span></div>
   <div class="ctas">
    <a class="btn p" href="https://store.steampowered.com/app/4514090/PSYCHOBYL/" target="_blank" rel="noopener"><span lang="en">Wishlist on Steam</span><span lang="tr">Steam'de İstek Listene Ekle</span></a>
    <a class="btn" href="#trailer"><span lang="en">Watch Trailer</span><span lang="tr">Fragmanı İzle</span></a>
@@ -164,6 +162,10 @@ footer img{height:34px;opacity:.7;margin-bottom:10px}
   </video>
   <div class="miss"><span lang="en">Trailer coming soon</span><span lang="tr">Fragman çok yakında</span></div>
  </div>
+ <div class="vcap">
+  <span><span lang="en">Gameplay trailer · captured in-game, no AI video</span><span lang="tr">Oynanış fragmanı · oyun içinden kaydedildi, yapay zeka videosu yok</span></span>
+  <a href="assets/video/trailer.mp4" download><span lang="en">Download MP4</span><span lang="tr">MP4 indir</span></a>
+ </div>
 </section>
 
 <section id="facts" class="rv">
@@ -173,32 +175,35 @@ footer img{height:34px;opacity:.7;margin-bottom:10px}
    <dt lang="en">Developer</dt><dt lang="tr">Geliştirici</dt><dd>Boisha Games</dd>
    <dt lang="en">Publisher</dt><dt lang="tr">Yayıncı</dt><dd>Boisha Games</dd>
    <dt lang="en">Platform</dt><dt lang="tr">Platform</dt><dd>PC (Windows) · Steam</dd>
-   <dt lang="en">Release</dt><dt lang="tr">Çıkış</dt><dd><span lang="en">Early Access, coming soon</span><span lang="tr">Erken Erişim, çok yakında</span></dd>
-   <dt lang="en">Demo</dt><dt lang="tr">Demo</dt><dd><span lang="en">Free · Steam Next Fest, Oct 19–26, 2026</span><span lang="tr">Ücretsiz · Steam Next Fest, 19–26 Ekim 2026</span></dd>
-   <dt lang="en">Price</dt><dt lang="tr">Fiyat</dt><dd>$8.99<br><small style="color:var(--dim)"><span lang="en">Regional pricing will be enabled</span><span lang="tr">Bölgesel fiyatlandırma etkin olacaktır</span></small></dd>
-   <dt lang="en">Genre</dt><dt lang="tr">Tür</dt><dd>Idle · Extraction · RPG</dd>
-   <dt lang="en">Players</dt><dt lang="tr">Oyuncu</dt><dd><span lang="en">Single-player</span><span lang="tr">Tek oyunculu</span></dd>
+   <dt lang="en">Release</dt><dt lang="tr">Çıkış</dt><dd><span lang="en">Early Access, December 3, 2026</span><span lang="tr">Erken Erişim, 3 Aralık 2026</span></dd>
+   <dt lang="en">Demo</dt><dt lang="tr">Demo</dt><dd><span lang="en">Free · Steam Next Fest, October 2026</span><span lang="tr">Ücretsiz · Steam Next Fest, Ekim 2026</span></dd>
+   <dt lang="en">Price</dt><dt lang="tr">Fiyat</dt><dd>$6 (USD)<br><small><span lang="en">Regional pricing on Steam</span><span lang="tr">Steam'de bölgesel fiyatlandırma</span></small></dd>
+   <dt lang="en">Genre</dt><dt lang="tr">Tür</dt><dd>Idle · Extraction · RPG · Auto-battler</dd>
+   <dt lang="en">Players</dt><dt lang="tr">Oyuncu</dt><dd><span lang="en">Single-player, optional asynchronous PvP (online)</span><span lang="tr">Tek oyunculu, isteğe bağlı asenkron PvP (çevrimiçi)</span></dd>
    <dt lang="en">Languages</dt><dt lang="tr">Diller</dt><dd><span lang="en">English, Turkish</span><span lang="tr">İngilizce, Türkçe</span></dd>
    <dt lang="en">Engine</dt><dt lang="tr">Motor</dt><dd><span lang="en">Custom (Electron, React, TypeScript)</span><span lang="tr">Özel (Electron, React, TypeScript)</span></dd>
    <dt lang="en">Press</dt><dt lang="tr">Basın</dt><dd><a href="mailto:boisha.gamedev@gmail.com">boisha.gamedev@gmail.com</a></dd>
   </dl></div>
   <div class="about">
-   <p class="lead" lang="en">In 2084 the Chernobyl Zone exploded a second time. This time it wasn't only radiation that spread. Consciousness spread too. Every mind that enters the Zone breaks apart and is rebuilt. They call it Genesis.</p>
-   <p class="lead" lang="tr">2084'te Çernobil Bölgesi ikinci kez patladı. Bu sefer yayılan sadece radyasyon değildi, bilinç de yayıldı. Bölge'ye giren her zihin önce parçalanıyor, sonra yeniden şekilleniyor. Buna Genesis diyorlar.</p>
-   <p lang="en">You are a stalker. You raid the Zone for loot and fight through waves of mutants, bandits and anomalies. Combat plays out on its own, turn by turn, while you shape everything around it: your build, your gear, your perks and the consumables you burn.</p>
-   <p lang="tr">Sen bir Stalker'sın. Bölge'ye ganimet için baskınlar yapıyor, mutant, haydut ve anomali dalgalarıyla savaşıyorsun. Dövüşler tur tur kendiliğinden ilerliyor, sen ise etrafındaki her şeyi şekillendiriyorsun: build'ini, ekipmanını, yeteneklerini ve kullandığın sarf malzemelerini.</p>
-   <p lang="en">The real decision in every raid is when to leave. Push one more wave for better loot, or extract before you die and lose half or all of what you carried. Between raids you rest at your watch post, upgrade your hideout, craft, research and prepare for harder parts of the Zone. Every raid brings you back a little stronger and takes you deeper in.</p>
-   <p lang="tr">Her baskındaki asıl karar ne zaman çıkacağın. Bir dalga daha ilerleyip daha iyi ganimet mi toplayacaksın, yoksa ölüp taşıdıklarının yarısını ya da tamamını kaybetmeden çıkışa mı gideceksin? Baskınlar arasında nöbet noktanda dinleniyor, sığınağını geliştiriyor, eşya üretiyor, araştırma yapıyor ve Bölge'nin daha zorlu kısımlarına hazırlanıyorsun. Her baskın seni biraz daha güçlü döndürüyor ve Bölge'nin daha derinlerine götürüyor.</p>
+   <p class="lead" lang="en">In 2084 the Chernobyl Zone exploded a second time. This time it wasn't only radiation that spread. Consciousness spread too. Every mind that enters the zone breaks apart and is rebuilt. They call it Genesis.</p>
+   <p class="lead" lang="tr">2084'te Çernobil Bölgesi ikinci kez patladı. Bu sefer yayılan sadece radyasyon değildi, bilinç de yayıldı. Bölgeye giren her zihin önce parçalanıyor, sonra yeniden şekilleniyor. Buna Genesis diyorlar.</p>
+   <p lang="en">You are a Drevnik, a stalker who raids the zone for loot and fights through waves of mutants, bandits and anomalies. Combat plays out on its own while you shape everything around it: your build, your gear, your perks and the consumables you burn.</p>
+   <p lang="tr">Sen bir Drevniksin: ganimet için bölgeye baskın yapan, mutant, haydut ve anomali dalgalarıyla savaşan bir stalker. Dövüşler kendiliğinden ilerliyor, sen ise etrafındaki her şeyi şekillendiriyorsun: build'ini, ekipmanını, yeteneklerini ve kullandığın sarf malzemelerini.</p>
+   <p lang="en">The real decision in every raid is when to leave. Push one more wave for better loot, or extract before you die and lose half or all of what you carried. Between raids you rest at your watch post, upgrade your hideout, craft, research and prepare for harder parts of the zone. Every raid brings you back a little stronger and takes you deeper in.</p>
+   <p lang="tr">Her baskındaki asıl karar ne zaman çıkacağın. Bir dalga daha ilerleyip daha iyi ganimet mi toplayacaksın, yoksa ölüp taşıdıklarının yarısını ya da tamamını kaybetmeden çıkışa mı gideceksin? Baskınlar arasında nöbet noktanda dinleniyor, sığınağını geliştiriyor, eşya üretiyor, araştırma yapıyor ve bölgenin daha zorlu kısımlarına hazırlanıyorsun. Her baskın seni biraz daha güçlü döndürüyor ve bölgenin daha derinlerine götürüyor.</p>
+   <p lang="en">The Early Access version launches on December 3, 2026. It adds Nabeg, an optional asynchronous PvP mode where Drevniks raid each other, along with clans, dungeons hidden beneath the maps and Overload levels that push the cap from 50 to 75. Early Access covers five Genesis cycles.</p>
+   <p lang="tr">Erken Erişim sürümü 3 Aralık 2026'da çıkıyor. Drevniklerin birbirine baskın yaptığı isteğe bağlı asenkron PvP modu Nabeg'i getiriyor. Yanında klanlar, haritaların altına gizlenmiş zindanlar ve seviye sınırını 50'den 75'e taşıyan Aşırı Yük de geliyor. Erken Erişim beş Genesis döngüsünü kapsıyor.</p>
    <p lang="en">The free demo has been downloaded over 1,600 times, and more than half of players stayed past the one hour mark.</p>
    <p lang="tr">Ücretsiz demo 1.600'den fazla indirildi ve oyuncuların yarısından fazlası bir saatten uzun oynadı.</p>
   </div>
  </div>
  <div class="nums">
   <div><strong>990+</strong><span lang="en">Items</span><span lang="tr">Eşya</span></div>
-  <div><strong>145</strong><span lang="en">Enemies</span><span lang="tr">Düşman</span></div>
-  <div><strong>157</strong><span lang="en">Perks</span><span lang="tr">Perk</span></div>
-  <div><strong>410</strong><span lang="en">Recipes</span><span lang="tr">Tarif</span></div>
+  <div><strong>225</strong><span lang="en">Enemies</span><span lang="tr">Düşman</span></div>
+  <div><strong>205</strong><span lang="en">Perks</span><span lang="tr">Perk</span></div>
+  <div><strong>442</strong><span lang="en">Recipes</span><span lang="tr">Tarif</span></div>
   <div><strong>20</strong><span lang="en">Maps</span><span lang="tr">Harita</span></div>
+  <div><strong>20</strong><span lang="en">Dungeons</span><span lang="tr">Zindan</span></div>
   <div><strong>99</strong><span lang="en">Achievements</span><span lang="tr">Başarım</span></div>
  </div>
 </section>
@@ -206,14 +211,17 @@ footer img{height:34px;opacity:.7;margin-bottom:10px}
 <section id="features" class="rv">
  <div class="hd"><h2><span lang="en">Key Features</span><span lang="tr">Öne Çıkanlar</span></h2><i></i><b>03</b></div>
  <div class="feat">
-  <article class="panel"><em>01</em><h3 lang="en">Decisions, not reflexes</h3><h3 lang="tr">Refleks değil, karar</h3><p lang="en">Fights resolve on their own, turn by turn. You win with the build, the gear, the consumables and the timing.</p><p lang="tr">Dövüşler tur tur kendiliğinden ilerliyor. Build, ekipman, sarf malzemesi ve doğru zamanlamayla kazanıyorsun.</p></article>
+  <article class="panel"><em>01</em><h3 lang="en">Decisions, not reflexes</h3><h3 lang="tr">Refleks değil, karar</h3><p lang="en">Fights resolve on their own. You win with the build, the gear, the consumables and the timing.</p><p lang="tr">Dövüşler kendiliğinden ilerliyor. Build, ekipman, sarf malzemesi ve doğru zamanlamayla kazanıyorsun.</p></article>
   <article class="panel"><em>02</em><h3 lang="en">Real extraction tension</h3><h3 lang="tr">Gerçek extraction gerilimi</h3><p lang="en">Die in a raid and you lose half or all of your loot, plus rubles and XP. Every extra wave is a gamble.</p><p lang="tr">Baskında ölürsen ganimetinin yarısını ya da tamamını, üstüne ruble ve XP kaybedersin. Her ekstra dalga bir kumar.</p></article>
-  <article class="panel"><em>03</em><h3 lang="en">A true idle layer</h3><h3 lang="tr">Gerçek bir idle katmanı</h3><p lang="en">Auto-raid, auto-sell, auto-craft and auto-equip keep your stalker working, and your hideout keeps producing while you're offline.</p><p lang="tr">Oto baskın, oto satış, oto üretim ve oto kuşanma stalker'ını çalıştırmaya devam eder, sığınağın sen yokken bile üretir.</p></article>
-  <article class="panel"><em>04</em><h3 lang="en">Deep build crafting</h3><h3 lang="tr">Derin build sistemi</h3><p lang="en">157 perks, weapon and armor signatures, set bonuses, 40 companions and 320 research entries to combine.</p><p lang="tr">157 perk, silah ve zırh imzaları, set bonusları, 40 yoldaş ve 320 araştırma kaydı.</p></article>
-  <article class="panel"><em>05</em><h3 lang="en">Hideout, crafting, traders</h3><h3 lang="tr">Sığınak, üretim, tüccarlar</h3><p lang="en">Rest at your watch post, scan the radar for signals, build facilities and work through 410 crafting recipes.</p><p lang="tr">Nöbet noktanda dinlen, radarda sinyal tara, tesisler kur ve 410 üretim tarifiyle ilerle.</p></article>
-  <article class="panel"><em>06</em><h3 lang="en">Genesis</h3><h3 lang="tr">Genesis</h3><p lang="en">At level 50 the Zone rebuilds you. A prestige loop that sends a stronger stalker into the deepest parts of the Zone.</p><p lang="tr">50. seviyede Bölge seni yeniden inşa eder. Daha güçlü bir stalker'ı Bölge'nin en derinine gönderen prestij döngüsü.</p></article>
+  <article class="panel"><em>03</em><h3 lang="en">A true idle layer</h3><h3 lang="tr">Gerçek bir idle katmanı</h3><p lang="en">Auto-raid, auto-sell, auto-craft and auto-equip keep your Drevnik working, and your hideout keeps producing while you're offline.</p><p lang="tr">Oto baskın, oto satış, oto üretim ve oto kuşanma Drevnik'ini çalıştırmaya devam eder, sığınağın sen yokken bile üretir.</p></article>
+  <article class="panel"><em>04</em><h3 lang="en">Deep build crafting</h3><h3 lang="tr">Derin build sistemi</h3><p lang="en">205 perks, weapon and armor signatures, set bonuses, 40 companions and 320 research entries to combine.</p><p lang="tr">205 perk, silah ve zırh imzaları, set bonusları, 40 yoldaş ve 320 araştırma kaydı.</p></article>
+  <article class="panel"><em>05</em><h3 lang="en">Hideout, crafting, traders</h3><h3 lang="tr">Sığınak, üretim, tüccarlar</h3><p lang="en">Rest at your watch post, scan the radar for signals, build facilities and work through 442 crafting recipes.</p><p lang="tr">Nöbet noktanda dinlen, radarda sinyal tara, tesisler kur ve 442 üretim tarifiyle ilerle.</p></article>
+  <article class="panel"><em>06</em><h3 lang="en">Genesis and Overload</h3><h3 lang="tr">Genesis ve Aşırı Yük</h3><p lang="en">At level 50 the zone rebuilds you, a prestige loop that sends a stronger Drevnik deeper in. Overload takes you past 50 up to 75, with +1% loot and damage per level.</p><p lang="tr">50. seviyede bölge seni yeniden inşa ediyor; daha güçlü bir Drevnik'i daha derine gönderen bir prestij döngüsü. Aşırı Yük seni 50'nin ötesine, 75'e kadar taşıyor, her seviye +%1 ganimet ve hasar veriyor.</p></article>
+  <article class="panel new"><em>07<i lang="en">NEW</i><i lang="tr">YENİ</i></em><h3 lang="en">Nabeg: async PvP</h3><h3 lang="tr">Nabeg: asenkron PvP</h3><p lang="en">An optional mode chosen per save. Raid other Drevniks while your defense loadout fights for you when you're offline. Win and take one item from each slot, climb from Silver to Platinum, and trade dog tags with Krazov.</p><p lang="tr">Kayıt başına seçilen isteğe bağlı bir mod. Diğer Drevniklere baskın yap, sen çevrimdışıyken savunma teçhizatın senin yerine savaşsın. Kazanınca her yuvadan bir eşya al, Gümüş'ten Platin'e tırman ve künyelerini Krazov'la takas et.</p></article>
+  <article class="panel new"><em>08<i lang="en">NEW</i><i lang="tr">YENİ</i></em><h3 lang="en">Dungeons</h3><h3 lang="tr">Zindanlar</h3><p lang="en">Beneath the maps lie dungeons with their own monsters and bosses. Keys drop on the map above, and most of the gear waits below.</p><p lang="tr">Haritaların altında kendi canavarları ve bossları olan zindanlar var. Anahtarlar üstteki haritada düşüyor, ekipmanın çoğu ise aşağıda bekliyor.</p></article>
+  <article class="panel new"><em>09<i lang="en">NEW</i><i lang="tr">YENİ</i></em><h3 lang="en">Clans</h3><h3 lang="tr">Klanlar</h3><p lang="en">Found or join a clan in Nabeg, build up a shared headquarters and take on weekly operations together.</p><p lang="tr">Nabeg'de klan kur ya da bir klana katıl, ortak karargâhı geliştir ve haftalık operasyonlara birlikte gir.</p></article>
  </div>
- <p class="pure"><span lang="en">Single-player · No microtransactions · No live service</span><span lang="tr">Tek oyunculu · Mikro ödeme yok · Live service yok</span></p>
+ <p class="pure"><span lang="en">Single-player at heart · Optional async PvP · No microtransactions</span><span lang="tr">Özünde tek oyunculu · İsteğe bağlı asenkron PvP · Mikro ödeme yok</span></p>
 </section>
 
 <section id="screens" class="rv">
@@ -224,7 +232,7 @@ footer img{height:34px;opacity:.7;margin-bottom:10px}
 <section id="assets" class="rv">
  <div class="hd"><h2><span lang="en">Logos &amp; Art</span><span lang="tr">Logo ve Görseller</span></h2><i></i><b>05</b></div>
  <div class="panel zip">
-  <div><h3 lang="en">Download everything</h3><h3 lang="tr">Hepsini indir</h3><p lang="en">10 screenshots (1920×1080 PNG), logos, capsules and key art · ZIP, 19 MB</p><p lang="tr">10 ekran görüntüsü (1920×1080 PNG), logolar, kapsüller ve ana görsel · ZIP, 19 MB</p></div>
+  <div><h3 lang="en">Download everything</h3><h3 lang="tr">Hepsini indir</h3><p lang="en">10 screenshots (1920×1080), logos, capsules and key art · ZIP, 16 MB</p><p lang="tr">10 ekran görüntüsü (1920×1080), logolar, kapsüller ve ana görsel · ZIP, 16 MB</p></div>
   <a class="btn p" href="assets/download/PSYCHOBYL_press_assets.zip" download><span lang="en">Download ZIP</span><span lang="tr">ZIP İndir</span></a>
  </div>
  <div class="assets" id="assetGrid"></div>
@@ -237,8 +245,8 @@ footer img{height:34px;opacity:.7;margin-bottom:10px}
   <article class="panel"><h3>Baisha</h3><span lang="en">Co-creator · Design · Balance</span><span lang="tr">Ortak yaratıcı · Tasarım · Denge</span><p lang="en">Shapes ideas, balance, playtesting and design decisions.</p><p lang="tr">Fikir geliştirme, denge, oyun testi ve tasarım kararlarını şekillendiriyor.</p></article>
  </div>
  <div class="panel note" style="margin-top:26px;margin-bottom:26px">
-  <p lang="en"><b class="raj" style="color:var(--g)">Origins.</b> PSYCHOBYL began as a love letter to the atmosphere of the S.T.A.L.K.E.R. series, reimagined in a completely different genre. Recreating the Zone as a first-person shooter wasn't realistic for a team of two, so we turned it into an extraction RPG built on decisions and economy. The idle layer is a nod to players who come home tired: open the game, see what your stalker brought back, then head into the next raid.</p>
-  <p lang="tr"><b class="raj" style="color:var(--g)">Çıkış noktası.</b> PSYCHOBYL, S.T.A.L.K.E.R. serisinin atmosferine duyduğumuz sevgiden doğdu, ama bambaşka bir türde yeniden yorumlandı. Bölge'yi birinci şahıs nişancı olarak yeniden yaratmak iki kişilik bir ekip için gerçekçi değildi, biz de onu kararlar ve ekonomi üzerine kurulu bir extraction RPG'ye dönüştürdük. Idle katmanı ise işten yorgun dönen oyunculara bir selam: oyunu açıyorsun, stalker'ının ne getirdiğini görüyorsun ve bir sonraki baskına çıkıyorsun.</p>
+  <p lang="en"><b class="raj" style="color:var(--g)">Origins.</b> PSYCHOBYL began as a love letter to the atmosphere of the S.T.A.L.K.E.R. series, reimagined in a completely different genre. Recreating the zone as a first-person shooter wasn't realistic for a team of two, so we turned it into an extraction RPG built on decisions and economy. The idle layer is a nod to players who come home tired: open the game, see what your Drevnik brought back, then head into the next raid.</p>
+  <p lang="tr"><b class="raj" style="color:var(--g)">Çıkış noktası.</b> PSYCHOBYL, S.T.A.L.K.E.R. serisinin atmosferine duyduğumuz sevgiden doğdu, ama bambaşka bir türde yeniden yorumlandı. Bölgeyi birinci şahıs nişancı olarak yeniden yaratmak iki kişilik bir ekip için gerçekçi değildi, biz de onu kararlar ve ekonomi üzerine kurulu bir extraction RPG'ye dönüştürdük. Idle katmanı ise işten yorgun dönen oyunculara bir selam: oyunu açıyorsun, Drevnik'inin ne getirdiğini görüyorsun ve bir sonraki baskına çıkıyorsun.</p>
   <div class="chips" style="justify-content:flex-start;margin-top:16px"><span>S.T.A.L.K.E.R.</span><span>Metro Exodus</span><span>Melvor Idle</span></div>
  </div>
  <div class="panel note" style="margin-top:26px">
@@ -261,18 +269,18 @@ footer img{height:34px;opacity:.7;margin-bottom:10px}
 
 <footer><img src="assets/img/brand/atom_logo.png" alt=""><br>© 2026 Boisha Games · PSYCHOBYL</footer>
 
-<div class="lb" id="lb"><img alt=""><div class="bar"><button id="lbPrev">‹</button><a id="lbPng" class="btn" download>PNG</a><button id="lbNext">›</button><button id="lbX">✕</button></div></div>
+<div class="lb" id="lb"><img alt=""><div class="bar"><button id="lbPrev">‹</button><a id="lbDl" class="btn" download>JPG</a><button id="lbNext">›</button><button id="lbX">✕</button></div></div>
 
 <script>
-const shots=['raid_combat','raid_overview','watch_post','hideout','stalker_inventory','perks','crafting','trader','map_select','intro_lore'];
+const shots=['00_genel_bakis','01_baskin','02_aktif_baskin','03_nobet','04_harita','05_drevnik','06_uretim','07_trader','08_siginak','09_perk'];
 const gal=document.getElementById('gal');
 shots.forEach((s,i)=>{const a=document.createElement('a');a.href='assets/img/shots/'+s+'.jpg';a.innerHTML='<img loading="lazy" src="assets/img/thumbs/'+s+'.jpg" alt="PSYCHOBYL screenshot">';a.onclick=e=>{e.preventDefault();openLb(i)};gal.appendChild(a)});
-const lb=document.getElementById('lb'),lbImg=lb.querySelector('img'),lbPng=document.getElementById('lbPng');let cur=0;
-function openLb(i){cur=(i+shots.length)%shots.length;lbImg.src='assets/img/shots/'+shots[cur]+'.jpg';lbPng.href='assets/img/shots/'+shots[cur]+'.png';lb.classList.add('on')}
+const lb=document.getElementById('lb'),lbImg=lb.querySelector('img'),lbDl=document.getElementById('lbDl');let cur=0;
+function openLb(i){cur=(i+shots.length)%shots.length;lbImg.src='assets/img/shots/'+shots[cur]+'.jpg';lbDl.href='assets/img/shots/'+shots[cur]+'.jpg';lb.classList.add('on')}
 document.getElementById('lbPrev').onclick=()=>openLb(cur-1);document.getElementById('lbNext').onclick=()=>openLb(cur+1);
 document.getElementById('lbX').onclick=()=>lb.classList.remove('on');lb.onclick=e=>{if(e.target===lb)lb.classList.remove('on')};
 addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowRight')openLb(cur+1);if(e.key==='ArrowLeft')openLb(cur-1)});
-const assets=[['wordmark.png','Logo','PNG'],['atom_logo.png','Atom','PNG'],['library_logo_1280x720.png','Library Logo','1280×720'],['header_capsule_920x430.png','Header Capsule','920×430'],['main_capsule_1232x706.png','Main Capsule','1232×706'],['vertical_capsule_748x896.png','Vertical Capsule','748×896'],['library_capsule_600x900.png','Library Capsule','600×900'],['keyart_1920x1080.jpg','Key Art','1920×1080'],['hero_3840x1240.jpg','Key Art (wide)','3840×1240']];
+const assets=[['wordmark.png','Logo','PNG'],['atom_logo.png','Atom','PNG'],['library_logo_1280x720.png','Library Logo','1280×720'],['header_capsule_920x430.png','Header Capsule','920×430'],['main_capsule_1232x706.png','Main Capsule','1232×706'],['vertical_capsule_748x896.png','Vertical Capsule','748×896'],['library_capsule_600x900.png','Library Capsule','600×900'],['hero_3840x1240.jpg','Key Art','3840×1240']];
 const ag=document.getElementById('assetGrid');
 assets.forEach(([f,n,d])=>{const p='assets/img/brand/'+f;ag.insertAdjacentHTML('beforeend','<a class="panel asset" href="'+p+'" download><div class="im"><img loading="lazy" src="'+p+'" alt=""></div><b>'+n+'</b><small>'+d+'</small></a>')});
 const v=document.querySelector('#vid video');v.querySelector('source').addEventListener('error',()=>document.getElementById('vid').classList.add('nov'));
